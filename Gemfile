@@ -11,7 +11,7 @@ gem "puma", ">= 5.0"
 gem "active_model_serializers", "~> 0.10"
 
 # Authentication
-gem "jwt", "~> 2.8"
+gem "jwt", "~> 3.1"
 gem "bcrypt", "~> 3.1.7"
 
 # CORS
