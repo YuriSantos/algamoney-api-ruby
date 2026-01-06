@@ -15,7 +15,7 @@ gem "jwt", "~> 2.8"
 gem "bcrypt", "~> 3.1.7"
 
 # CORS
-gem "rack-cors", "~> 2.0"
+gem "rack-cors", "~> 3.0"
 
 # AWS S3
 gem "aws-sdk-s3", "~> 1.141"
