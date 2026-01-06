@@ -3,7 +3,7 @@ source "https://rubygems.org"
 ruby "3.4.8"
 
 # Core Rails
-gem "rails", "~> 7.2.2"
+gem "rails", "~> 8.1.1"
 gem "mysql2", "~> 0.5"
 gem "puma", ">= 5.0"
 
