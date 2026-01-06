@@ -16,10 +16,12 @@ class ApplicationController < ActionController::API
 
     begin
       decoded = JsonWebToken.decode(token)
-      @current_user = Usuario.find_by!(email: decoded[:sub])
+      @current_user = Usuario.find(decoded[:user_id])
       @current_permissions = decoded[:authorities] || []
-    rescue JWT::DecodeError, ActiveRecord::RecordNotFound
-      render json: { error: 'Token inválido ou expirado' }, status: :unauthorized
+    rescue JWT::DecodeError => e
+      render json: { error: "Token inválido ou expirado: #{e.message}" }, status: :unauthorized
+    rescue ActiveRecord::RecordNotFound
+      render json: { error: 'Usuário não encontrado' }, status: :unauthorized
     end
   end
 

@@ -5,7 +5,8 @@ class AuthController < ApplicationController
     usuario = Usuario.find_by(email: params[:email])
 
     if usuario&.authenticate(params[:senha])
-      token = JsonWebToken.encode(usuario)
+      payload = { user_id: usuario.codigo, email: usuario.email, nome: usuario.nome }
+      token = JsonWebToken.encode(payload, 30.minutes.from_now)
       render json: {
         access_token: token,
         token_type: 'Bearer',
