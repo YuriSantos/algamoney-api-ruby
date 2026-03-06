@@ -18,7 +18,7 @@ gem "bcrypt", "~> 3.1.7"
 gem "rack-cors", "~> 2.0"
 
 # AWS S3
-gem "aws-sdk-s3", "~> 1.141"
+gem "aws-sdk-s3", "~> 1.215"
 
 # Pagination
 gem "kaminari", "~> 1.2"
