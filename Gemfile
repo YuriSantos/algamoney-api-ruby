@@ -12,7 +12,7 @@ gem "active_model_serializers", "~> 0.10"
 
 # Authentication
 gem "jwt", "~> 2.8"
-gem "bcrypt", "~> 3.1.7"
+gem "bcrypt", "~> 3.1.22"
 
 # CORS
 gem "rack-cors", "~> 2.0"
